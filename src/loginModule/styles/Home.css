@@ -1,0 +1,35 @@
+.StartPage{
+    background-color: rgb(255, 190, 219);
+     min-height: 100vh;
+      min-width: 100vh;
+      padding-top: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+p{ 
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(79, 1, 36);
+}
+button{
+    background-color: rgb(223, 23, 113);
+    color: beige;
+    border-radius: 5px;   
+    box-shadow:rgb(67, 49, 57);
+    padding: 10px 32px;
+    text-decoration: none;
+    display:flex;
+    align-items: center;
+    margin: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.Buttons{
+    padding: 30px;
+    align-items: center;
+}
+.text{
+    color:  rgb(79, 1, 36);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
